@@ -1,0 +1,7 @@
+dist/
+package-lock.json
+AGENTS.md
+SPEC.md
+DESIGN.md
+playwright-report/
+test-results/
